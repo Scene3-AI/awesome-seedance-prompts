@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-22",
+  "homepage": "https://seedance3.cc/seedance-prompts",
+  "prompts": [
+    {
+      "id": "s26-wok",
+      "slug": "flame-seared-street-wok-commercial",
+      "title": "Flame-Seared Street Wok Commercial",
+      "description": "A chef with a seasoned steel wok. A dark open kitchen with stove grates.",
+      "category": "Product & Commercials",
+      "tags": [
+        "wok",
+        "Product & Commercials",
+        "native audio"
+      ],
+      "model": "Seedance 2.6 Flash",
+      "generationMode": "text",
+      "prompt": "Dramatic high-speed commercial shot in a dark, moody open kitchen: a seasoned chef tosses a seasoned steel wok as a towering plume of bright orange flame erupts upward, sending glistening slices of red chili, scallions, and golden garlic soaring into the air in crisp slow motion. Glowing embers and tiny oil droplets sparkle against the dark background. Tight low-angle push-in camera, rich rim lighting illuminating the chef's focused eyes and rising steam. Audio: fierce wok sizzle, sudden roar of flame, and sharp metallic scrape; no music or dialogue. Realistic fire and physics, no text, logos, or distorted hands.",
+      "videoUrl": "https://media.seedance3.cc/video%20(1).mp4",
+      "thumbnailUrl": "/seedance/prompts/flame-seared-wok.webp",
+      "duration": 4.041667,
+      "resolution": "720p",
+      "aspectRatio": "16:9",
+      "nativeAudio": true,
+      "promptBreakdown": {
+        "subject": "A chef with a seasoned steel wok.",
+        "action": "Vegetables rise above a flaming pan.",
+        "environment": "A dark open kitchen with stove grates.",
+        "cameraMovement": "A tight low-angle push-in toward the wok.",
+        "lighting": "Orange flames and rim light reveal steam.",
+        "audio": "Requested sizzle, flame roar and metal scrape.",
+        "constraints": "No text, logos or distorted hands."
+      },
+      "promptVariations": [
+        "Replace chili with mushrooms and green peppers, retaining the controlled toss and low-angle push-in.",
+        "Use a wider locked view showing the stove and chef together, keeping flame contrast without music."
+      ],
+      "recommendedSettings": {
+        "model": "Seedance 2.6 Flash",
+        "generationMode": "text",
+        "duration": "4s",
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "nativeAudio": true,
+        "notes": "User-reported generation request. Output metadata is separately measured."
+      },
+      "referenceRequired": false,
+      "referenceNotes": "No upload required. Use original fictional subjects rather than identifiable people or branded products.",
+      "testResult": {
+        "summary": "User-generated platform result. Independently decoded and played in Chromium at 1280 × 720, 4.041667s. A chef is visible above a flaming wok with airborne sliced ingredients. Audio was requested on; audio content has not been independently listened to.",
+        "testedAt": "2026-12-22",
+        "outputUrl": "https://media.seedance3.cc/video%20(1).mp4"
+      },
+      "createdAt": "2026-12-22",
+      "updatedAt": "2026-12-22"
+    },
+    {
+      "id": "s26-chase",
+      "slug": "neon-rainy-cyber-avenue-chase",
+      "title": "Neon Rainy Cyber Avenue Chase",
+      "description": "A dark unbranded sports coupe. A futuristic neon avenue during heavy rain.",
+      "category": "Action & Camera Movement",
+      "tags": [
+        "chase",
+        "Action & Camera Movement",
+        "native audio"
+      ],
+      "model": "Seedance 2.6 Flash",
+      "generationMode": "text",
+      "prompt": "Cinematic night action shot during heavy rain on a neon-lit futuristic urban avenue: a sleek matte-black unbranded sports coupe speeds through shimmering puddles, kicking up dramatic fans of backlit rainwater spray. Vibrant magenta and cyan neon signs reflect vividly across the wet asphalt and curved bodywork. Ultra-low ground-level tracking shot racing alongside the front wheel, raindrops streaking past the lens, shallow depth of field. Audio: wet tire rush through water, heavy rain, and deep electric hum; no voice-over. Stable car proportions, no readable text, logos, or license plates.",
+      "videoUrl": "https://media.seedance3.cc/che.mp4",
+      "thumbnailUrl": "/seedance/prompts/neon-rainy-cyber-chase.webp",
+      "duration": 4.041667,
+      "resolution": "720p",
+      "aspectRatio": "16:9",
+      "nativeAudio": true,
+      "promptBreakdown": {
+        "subject": "A dark unbranded sports coupe.",
+        "action": "The car moves along reflective wet pavement.",
+        "environment": "A futuristic neon avenue during heavy rain.",
+        "cameraMovement": "A low tracking view beside the front wheel.",
+        "lighting": "Magenta and cyan reflect on wet bodywork.",
+        "audio": "Requested tire rush, rain and electric hum.",
+        "constraints": "Stable proportions, no readable signs or plates."
+      },
+      "promptVariations": [
+        "Replace magenta signage with amber while keeping cyan wet-road reflections and the same low tracking shot.",
+        "Use a low rear three-quarter view of the unbranded coupe, with restrained spray and a steady horizon."
+      ],
+      "recommendedSettings": {
+        "model": "Seedance 2.6 Flash",
+        "generationMode": "text",
+        "duration": "4s",
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "nativeAudio": true,
+        "notes": "User-reported generation request. Output metadata is separately measured."
+      },
+      "referenceRequired": false,
+      "referenceNotes": "No upload required. Use original fictional subjects rather than identifiable people or branded products.",
+      "testResult": {
+        "summary": "User-generated platform result. Independently decoded and played in Chromium at 1280 × 720, 4.041667s. A full dark coupe is visible over wet pavement with cyan and magenta reflections. Audio was requested on; audio content has not been independently listened to.",
+        "testedAt": "2026-12-22",
+        "outputUrl": "https://media.seedance3.cc/che.mp4"
+      },
+      "createdAt": "2026-12-22",
+      "updatedAt": "2026-12-22"
+    },
+    {
+      "id": "s26-whale",
+      "slug": "bioluminescent-whale-over-cloud-city",
+      "title": "Bioluminescent Whale Over Cloud City",
+      "description": "A luminous whale over a cliffside city. Indigo twilight clouds around a fantasy city.",
+      "category": "Animation",
+      "tags": [
+        "whale",
+        "Animation",
+        "native audio"
+      ],
+      "model": "Seedance 2.6 Flash",
+      "generationMode": "text",
+      "prompt": "Breathtaking hand-painted fantasy anime establishing shot at twilight: an enormous translucent bioluminescent whale glides gracefully through swirling indigo clouds directly above a lantern-lit cliffside city. Trails of glowing cyan and gold stardust drift down from its fins toward the warm golden rooftops below. Sweeping upward tilt and slow forward camera drift, dramatic scale, rich cel-shaded detail and luminous atmospheric depth. Audio: deep ethereal whale resonance, soft high-altitude wind, and distant chimes; no dialogue. Crisp architecture, no text, logos, or jarring cuts.",
+      "videoUrl": "https://media.seedance3.cc/jinyu.mp4",
+      "thumbnailUrl": "/seedance/prompts/bioluminescent-whale-cloud-city.webp",
+      "duration": 4.041667,
+      "resolution": "720p",
+      "aspectRatio": "16:9",
+      "nativeAudio": true,
+      "promptBreakdown": {
+        "subject": "A luminous whale over a cliffside city.",
+        "action": "The whale glides above warm-lit rooftops.",
+        "environment": "Indigo twilight clouds around a fantasy city.",
+        "cameraMovement": "An upward tilt and slow forward drift.",
+        "lighting": "Cyan and gold above warm city windows.",
+        "audio": "Requested whale resonance, wind and chimes.",
+        "constraints": "Stable architecture; no text or abrupt cuts."
+      },
+      "promptVariations": [
+        "Move the city to snowy mountain terraces and replace stardust with softly glowing ice particles.",
+        "Use a wide locked skyline shot with the whale crossing slowly above warm windows."
+      ],
+      "recommendedSettings": {
+        "model": "Seedance 2.6 Flash",
+        "generationMode": "text",
+        "duration": "4s",
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "nativeAudio": true,
+        "notes": "User-reported generation request. Output metadata is separately measured."
+      },
+      "referenceRequired": false,
+      "referenceNotes": "No upload required. Use original fictional subjects rather than identifiable people or branded products.",
+      "testResult": {
+        "summary": "User-generated platform result. Independently decoded and played in Chromium at 1280 × 720, 4.041667s. A translucent cyan-and-gold whale stretches above warm-lit tiered buildings. Audio was requested on; audio content has not been independently listened to.",
+        "testedAt": "2026-12-22",
+        "outputUrl": "https://media.seedance3.cc/jinyu.mp4"
+      },
+      "createdAt": "2026-12-22",
+      "updatedAt": "2026-12-22"
+    },
+    {
+      "id": "s26-cat",
+      "slug": "astronaut-cat-orbital-lip-sync",
+      "title": "Astronaut Cat Orbital Lip Sync",
+      "description": "A ginger cat in a white astronaut suit, framed against the blue Earth.",
+      "category": "Dialogue & Lip Sync",
+      "tags": [
+        "cat",
+        "space station",
+        "dialogue",
+        "native audio"
+      ],
+      "model": "Seedance 2.6",
+      "generationMode": "text",
+      "prompt": "Ultra-realistic cinematic close-up inside an orbital space station: an adorable fluffy ginger tabby cat wearing a finely detailed miniature white astronaut spacesuit with an open helmet collar floats beside a huge curved viewport showing the glowing blue Earth below. The cat blinks its bright amber eyes, looks directly into the camera, and speaks clearly in a witty, calm English voice with natural lip sync: \"Houston, we have a problem—I'm out of treats.\" Crisp rim light from Earth's horizon glowing across every whisker and fur strand, gentle zero-gravity camera drift, shallow depth of field. Audio: clear witty voice, subtle space station hum; no music. Photorealistic fur, natural jaw movement, no subtitles, text, or logos.",
+      "videoUrl": "https://media.seedance3.cc/mao.mp4",
+      "thumbnailUrl": "/seedance/prompts/astronaut-cat-space-station.webp",
+      "duration": 4.064,
+      "resolution": "720p",
+      "aspectRatio": "16:9",
+      "nativeAudio": true,
+      "promptBreakdown": {
+        "subject": "A fluffy ginger tabby in a miniature white astronaut suit.",
+        "action": "The cat looks toward the lens, blinks and delivers one short line.",
+        "environment": "An orbital station beside a curved viewport overlooking Earth.",
+        "cameraMovement": "A close-up with a gentle zero-gravity drift and shallow depth of field.",
+        "lighting": "A cool rim light from the blue planetary horizon reveals fur and whiskers.",
+        "audio": "Requested calm, witty English dialogue and a low station hum, without music.",
+        "constraints": "Request natural jaw motion, photorealistic fur and no subtitles, text or logos."
+      },
+      "promptVariations": [
+        "Keep the orbital close-up and ginger cat, but replace the line with \"Mission control, the snack supply is critically low.\" Retain a soft station hum and no music.",
+        "Place the same fictional astronaut cat beside a viewport overlooking the Moon. Use a slow lateral drift and the short line \"One small paw for a cat.\" Keep clear dialogue and restrained jaw motion."
+      ],
+      "recommendedSettings": {
+        "model": "Seedance 2.6",
+        "generationMode": "text",
+        "duration": "4s",
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "nativeAudio": true,
+        "notes": "Seedance 2.6 · 4s · 720p · 16:9 · native audio on. Review the spoken line and lip sync after generation."
+      },
+      "referenceRequired": false,
+      "referenceNotes": "No reference upload required. Use a fictional animal and an original space-station setting.",
+      "testResult": {
+        "summary": "Independently decoded and advanced playback at 1280×720, duration 4.064s. The 1.4s frame shows a ginger cat facing the camera with an open mouth, a white suit and blue Earth through the viewport. A flag-style shoulder patch is visible despite the no-logos instruction. Speech intelligibility and lip-sync accuracy were not independently auditioned or verified.",
+        "testedAt": "2026-12-22",
+        "outputUrl": "https://media.seedance3.cc/mao.mp4"
+      },
+      "createdAt": "2026-12-22",
+      "updatedAt": "2026-12-22"
+    },
+    {
+      "id": "s26-iced-espresso-splash",
+      "slug": "iced-espresso-macro-splash",
+      "title": "Iced Espresso Macro Splash",
+      "description": "An iced espresso pour captured as a dark, high-speed macro commercial with amber crema and crisp liquid detail.",
+      "category": "Product & Commercials",
+      "tags": [
+        "iced espresso",
+        "macro",
+        "commercial",
+        "silent sample"
+      ],
+      "model": "Seedance 2.6 Flash",
+      "generationMode": "text",
+      "prompt": "Ultra high-speed macro commercial shot in a pitch-black studio: rich dark espresso pours violently over crystal-clear ice cubes inside a faceted glass, sending golden-amber crema swirls and glistening liquid droplets splashing upward in crisp slow motion. Dramatic backlit rim lighting illuminates every bubble and glass edge. Smooth micro push-in camera. Audio: crisp ice clink, rich espresso pour, subtle fizzy splash; no music. Photorealistic liquid physics, no text or logos.",
+      "videoUrl": "https://media.seedance3.cc/1.mp4",
+      "thumbnailUrl": "/seedance/prompts/iced-espresso-splash.webp",
+      "duration": 4.042,
+      "resolution": "720p",
+      "aspectRatio": "16:9",
+      "nativeAudio": false,
+      "promptBreakdown": {
+        "subject": "Dark espresso pouring over clear ice in a faceted glass.",
+        "action": "Crema and liquid droplets splash upward in slow motion.",
+        "environment": "A pitch-black commercial studio.",
+        "cameraMovement": "A smooth micro push-in.",
+        "lighting": "Dramatic backlit rim light reveals bubbles and glass edges.",
+        "audio": "Requested ice clink, espresso pour and subtle splash.",
+        "constraints": "Photoreal liquid physics; no text or logos."
+      },
+      "promptVariations": [
+        "Use a clear highball glass and a single large ice sphere; retain amber crema and the black studio.",
+        "Hold a locked macro frame as coffee lands on ice, with backlit droplets crossing the top third."
+      ],
+      "recommendedSettings": {
+        "model": "Seedance 2.6 Flash",
+        "generationMode": "text",
+        "duration": "4s",
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "nativeAudio": false,
+        "notes": "Sample rendered silent (Audio off); toggle Native Audio on to include the Audio cues."
+      },
+      "referenceRequired": false,
+      "referenceNotes": "No reference upload required.",
+      "testResult": {
+        "summary": "AVFoundation measured 1280 × 720, 4.042 seconds, with zero audio tracks; the sample rendered silent.",
+        "testedAt": "2026-12-22",
+        "outputUrl": "https://media.seedance3.cc/1.mp4"
+      },
+      "createdAt": "2026-12-22",
+      "updatedAt": "2026-12-22"
+    },
+    {
+      "id": "s26-tourbillon-watch-macro",
+      "slug": "obsidian-tourbillon-watch-macro",
+      "title": "Obsidian Tourbillon Watch Macro",
+      "description": "A rose-gold skeleton tourbillon watch turns above wet obsidian under a moving studio highlight.",
+      "category": "Product & Commercials",
+      "tags": [
+        "watch",
+        "tourbillon",
+        "macro",
+        "silent sample"
+      ],
+      "model": "Seedance 2.6 Flash",
+      "generationMode": "text",
+      "prompt": "Extreme macro luxury studio film of a matte-black and rose-gold skeleton tourbillon wristwatch resting on wet obsidian stone. Precision golden gears spin smoothly inside the sapphire crystal case as a razor-sharp beam of cool white light sweeps across the metallic bevels and water beads. Ultra-smooth slow orbital slider shot. Audio: crisp mechanical ticking, subtle deep studio ambience; no music. Photorealistic metal reflections, no brand logos or text.",
+      "videoUrl": "https://media.seedance3.cc/2.mp4",
+      "thumbnailUrl": "/seedance/prompts/tourbillon-watch-macro.webp",
+      "duration": 4.042,
+      "resolution": "720p",
+      "aspectRatio": "16:9",
+      "nativeAudio": false,
+      "promptBreakdown": {
+        "subject": "A matte-black and rose-gold skeleton tourbillon watch.",
+        "action": "Gears turn while a narrow highlight crosses the case.",
+        "environment": "Wet obsidian in a dark luxury studio.",
+        "cameraMovement": "An ultra-smooth slow orbital slider move.",
+        "lighting": "A cool white beam reveals bevels, crystal and water beads.",
+        "audio": "Requested ticking and subtle studio ambience.",
+        "constraints": "Photoreal reflections; no brand marks or text."
+      },
+      "promptVariations": [
+        "Replace the cool beam with a narrow amber rim while keeping the watch geometry fixed.",
+        "Use a locked extreme macro on the rotating tourbillon and let water beads catch one moving highlight."
+      ],
+      "recommendedSettings": {
+        "model": "Seedance 2.6 Flash",
+        "generationMode": "text",
+        "duration": "4s",
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "nativeAudio": false,
+        "notes": "Sample rendered silent (Audio off); toggle Native Audio on to include the Audio cues."
+      },
+      "referenceRequired": false,
+      "referenceNotes": "No reference upload required.",
+      "testResult": {
+        "summary": "AVFoundation measured 1280 × 720, 4.042 seconds, with zero audio tracks; the sample rendered silent.",
+        "testedAt": "2026-12-22",
+        "outputUrl": "https://media.seedance3.cc/2.mp4"
+      },
+      "createdAt": "2026-12-22",
+      "updatedAt": "2026-12-22"
+    },
+    {
+      "id": "s26-fpv-waterfall-canyon",
+      "slug": "fpv-waterfall-canyon-dive",
+      "title": "FPV Waterfall Canyon Dive",
+      "description": "A continuous FPV dive races through an emerald canyon toward a waterfall and rainbow mist.",
+      "category": "Action & Camera Movement",
+      "tags": [
+        "FPV",
+        "waterfall",
+        "canyon",
+        "silent sample"
+      ],
+      "model": "Seedance 2.6 Flash",
+      "generationMode": "text",
+      "prompt": "Exhilarating first-person FPV drone shot diving rapidly down a lush emerald canyon toward a thundering waterfall, skimming inches above turquoise rapids and slicing straight through a glowing rainbow mist cloud at high speed. Bright sunlight shafts pierce the canyon walls, water droplets streaking past the lens. Continuous fluid forward dive. Audio: roaring waterfall rush, howling wind whoosh; no music. Hyper-realistic motion physics, no distortion or text.",
+      "videoUrl": "https://media.seedance3.cc/3.mp4",
+      "thumbnailUrl": "/seedance/prompts/fpv-waterfall-canyon.webp",
+      "duration": 4.042,
+      "resolution": "720p",
+      "aspectRatio": "16:9",
+      "nativeAudio": false,
+      "promptBreakdown": {
+        "subject": "An FPV camera diving through an emerald canyon.",
+        "action": "It skims above rapids and passes through rainbow mist.",
+        "environment": "A lush canyon, turquoise water and a waterfall.",
+        "cameraMovement": "One continuous, fast forward dive.",
+        "lighting": "Sun shafts cut across canyon walls and water droplets.",
+        "audio": "Requested waterfall roar and wind rush.",
+        "constraints": "Keep motion fluid without distortion or text."
+      },
+      "promptVariations": [
+        "Start above a river bend and descend in one continuous line through a narrow mist plume.",
+        "Keep the speed lower and skim just above the rapids before rising beside the waterfall."
+      ],
+      "recommendedSettings": {
+        "model": "Seedance 2.6 Flash",
+        "generationMode": "text",
+        "duration": "4s",
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "nativeAudio": false,
+        "notes": "Sample rendered silent (Audio off); toggle Native Audio on to include the Audio cues."
+      },
+      "referenceRequired": false,
+      "referenceNotes": "No reference upload required.",
+      "testResult": {
+        "summary": "AVFoundation measured 1280 × 720, 4.042 seconds, with zero audio tracks; the sample rendered silent.",
+        "testedAt": "2026-12-22",
+        "outputUrl": "https://media.seedance3.cc/3.mp4"
+      },
+      "createdAt": "2026-12-22",
+      "updatedAt": "2026-12-22"
+    },
+    {
+      "id": "s26-corgi-chef-torch",
+      "slug": "michelin-corgi-creme-brulee-chef",
+      "title": "Michelin Corgi Crème Brûlée Chef",
+      "description": "A chef corgi caramelizes a crème brûlée in a warm, cinematic open kitchen.",
+      "category": "Cinematic",
+      "tags": [
+        "corgi",
+        "chef",
+        "crème brûlée",
+        "silent sample"
+      ],
+      "model": "Seedance 2.6 Flash",
+      "generationMode": "text",
+      "prompt": "Cinematic medium close-up in a moody Michelin open kitchen: an adorable fluffy Welsh Corgi wearing a crisp white chef hat and tailored apron leans over a porcelain ramekin, expertly firing a bright blue-and-orange kitchen blowtorch as golden sugar bubbles and caramelizes into a glowing crispy crust with tiny rising sparks. Warm dramatic rim lighting reflects in the Corgi's focused dark eyes. Smooth low-angle push-in camera. Audio: fierce blowtorch hiss, crackling caramelizing sugar; no music or speech. Photorealistic fur and flame physics, no text or logos.",
+      "videoUrl": "https://media.seedance3.cc/4.mp4",
+      "thumbnailUrl": "/seedance/prompts/corgi-chef-torch.webp",
+      "duration": 4.042,
+      "resolution": "720p",
+      "aspectRatio": "16:9",
+      "nativeAudio": false,
+      "promptBreakdown": {
+        "subject": "A Welsh Corgi chef in a hat and tailored apron.",
+        "action": "The corgi torches sugar on a porcelain ramekin.",
+        "environment": "A moody open kitchen.",
+        "cameraMovement": "A smooth low-angle push-in.",
+        "lighting": "Warm dramatic rim light catches the corgi’s eyes.",
+        "audio": "Requested blowtorch hiss and crackling sugar.",
+        "constraints": "Photoreal fur and flame; no text, logos or speech."
+      },
+      "promptVariations": [
+        "Show the sugar crust bubbling in a tighter ramekin close-up, keeping the corgi’s paws outside the flame.",
+        "Use a steady medium shot with warm kitchen practicals and a short, controlled torch pass."
+      ],
+      "recommendedSettings": {
+        "model": "Seedance 2.6 Flash",
+        "generationMode": "text",
+        "duration": "4s",
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "nativeAudio": false,
+        "notes": "Sample rendered silent (Audio off); toggle Native Audio on to include the Audio cues."
+      },
+      "referenceRequired": false,
+      "referenceNotes": "No reference upload required.",
+      "testResult": {
+        "summary": "AVFoundation measured 1280 × 720, 4.042 seconds, with zero audio tracks; the sample rendered silent.",
+        "testedAt": "2026-12-22",
+        "outputUrl": "https://media.seedance3.cc/4.mp4"
+      },
+      "createdAt": "2026-12-22",
+      "updatedAt": "2026-12-22"
+    },
+    {
+      "id": "s26-bamboo-fan-rain",
+      "slug": "bamboo-forest-raindrop-freeze",
+      "title": "Bamboo Forest Raindrop Freeze",
+      "description": "A fan snap sends rain through a moonlit bamboo forest in a dramatic slow-motion arc.",
+      "category": "Action & Camera Movement",
+      "tags": [
+        "bamboo",
+        "fan",
+        "rain",
+        "silent sample"
+      ],
+      "model": "Seedance 2.6 Flash",
+      "generationMode": "text",
+      "prompt": "Epic wuxia high-speed cinematic shot in a misty dark-green bamboo forest during a heavy downpour: a martial artist in flowing ink-black silk robes snaps open a gilded folding fan with explosive speed, sending a shimmering shockwave arc of thousands of raindrops freezing briefly in midair before exploding outward like crystal blades in dramatic slow motion. Shafts of silver moonlight cut through the wet bamboo stalks. Sweeping low-angle orbital tracking shot. Audio: sharp whip-crack of folding fan, sudden heavy rain roar, rushing wind; no music. Realistic water physics, no distorted hands or text.",
+      "videoUrl": "https://media.seedance3.cc/5.mp4",
+      "thumbnailUrl": "/seedance/prompts/bamboo-fan-rain.webp",
+      "duration": 4.042,
+      "resolution": "720p",
+      "aspectRatio": "16:9",
+      "nativeAudio": false,
+      "promptBreakdown": {
+        "subject": "A martial artist in ink-black silk robes with a gilded fan.",
+        "action": "A fan snap freezes then scatters a curved sheet of rain.",
+        "environment": "A misty bamboo forest in heavy rain.",
+        "cameraMovement": "A sweeping low-angle orbital track.",
+        "lighting": "Silver moonbeams cut through wet bamboo.",
+        "audio": "Requested fan crack, rain roar and rushing wind.",
+        "constraints": "Realistic water; no distorted hands or text."
+      },
+      "promptVariations": [
+        "Use a slower fan opening and hold the suspended droplets in a clean crescent before release.",
+        "Replace the orbital move with a low lateral track along the bamboo as the rain arc crosses frame."
+      ],
+      "recommendedSettings": {
+        "model": "Seedance 2.6 Flash",
+        "generationMode": "text",
+        "duration": "4s",
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "nativeAudio": false,
+        "notes": "Sample rendered silent (Audio off); toggle Native Audio on to include the Audio cues."
+      },
+      "referenceRequired": false,
+      "referenceNotes": "No reference upload required.",
+      "testResult": {
+        "summary": "AVFoundation measured 1280 × 720, 4.042 seconds, with zero audio tracks; the sample rendered silent.",
+        "testedAt": "2026-12-22",
+        "outputUrl": "https://media.seedance3.cc/5.mp4"
+      },
+      "createdAt": "2026-12-22",
+      "updatedAt": "2026-12-22"
+    },
+    {
+      "id": "s26-popup-gothic-castle",
+      "slug": "living-popup-gothic-castle-book",
+      "title": "Living Pop-Up Gothic Castle Book",
+      "description": "An illuminated miniature Gothic castle rises from an open storybook in a candlelit library.",
+      "category": "Animation",
+      "tags": [
+        "pop-up book",
+        "gothic castle",
+        "VFX",
+        "silent sample"
+      ],
+      "model": "Seedance 2.6 Flash",
+      "generationMode": "text",
+      "prompt": "Magical photorealistic VFX macro shot on a warm candlelit wooden library table: as an ancient leather-bound book lies open, an intricate miniature Gothic castle with glowing golden windows, spiraling towers, tiny swirling clouds, and cascading waterfalls rapidly rises and unfolds directly from the illuminated parchment pages in one seamless sweep. Golden dust motes drift upward through warm volumetric light beams. Smooth sweeping dolly-in and tilt-up camera. Audio: crisp parchment rustle, shimmering magical chime, gentle stone rumble; no music. Hyper-detailed miniature architecture, no text or logos.",
+      "videoUrl": "https://media.seedance3.cc/6.mp4",
+      "thumbnailUrl": "/seedance/prompts/popup-gothic-castle.webp",
+      "duration": 4.042,
+      "resolution": "720p",
+      "aspectRatio": "16:9",
+      "nativeAudio": false,
+      "promptBreakdown": {
+        "subject": "An open leather-bound book and a miniature Gothic castle.",
+        "action": "The castle unfolds from illuminated parchment.",
+        "environment": "A wooden library table in candlelight.",
+        "cameraMovement": "A sweeping dolly-in with a tilt-up.",
+        "lighting": "Warm volumetric beams catch golden dust.",
+        "audio": "Requested parchment rustle, chime and gentle rumble.",
+        "constraints": "Miniature detail; no text or logos."
+      },
+      "promptVariations": [
+        "Have one small tower rise first, followed by the castle walls in a single smooth unfolding motion.",
+        "Keep the camera locked above the book while golden windows illuminate the paper architecture."
+      ],
+      "recommendedSettings": {
+        "model": "Seedance 2.6 Flash",
+        "generationMode": "text",
+        "duration": "4s",
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "nativeAudio": false,
+        "notes": "Sample rendered silent (Audio off); toggle Native Audio on to include the Audio cues."
+      },
+      "referenceRequired": false,
+      "referenceNotes": "No reference upload required.",
+      "testResult": {
+        "summary": "AVFoundation measured 1280 × 720, 4.042 seconds, with zero audio tracks; the sample rendered silent.",
+        "testedAt": "2026-12-22",
+        "outputUrl": "https://media.seedance3.cc/6.mp4"
+      },
+      "createdAt": "2026-12-22",
+      "updatedAt": "2026-12-22"
+    },
+    {
+      "id": "s26-champagne-diver",
+      "slug": "miniature-diver-champagne-flute",
+      "title": "Miniature Diver in Champagne Flute",
+      "description": "A brass miniature diver descends through sparkling golden champagne in a velvet-dark studio.",
+      "category": "Product & Commercials",
+      "tags": [
+        "champagne",
+        "miniature diver",
+        "luxury",
+        "silent sample"
+      ],
+      "model": "Seedance 2.6 Flash",
+      "generationMode": "text",
+      "prompt": "Surreal luxury commercial macro shot inside a glowing crystal champagne flute filled with sparkling golden liquid: a tiny photorealistic deep-sea diver in a polished vintage brass diving suit glides gracefully downward as streams of luminous golden champagne bubbles rise rapidly past them like underwater stars against a dark velvet studio background. Rich backlit golden refraction illuminates every rising bubble. Smooth vertical tracking shot following the diver. Audio: crisp sparkling effervescence, gentle muffled underwater bubbles; no music. Photorealistic glass refraction and liquid physics, no text or logos.",
+      "videoUrl": "https://media.seedance3.cc/7.mp4",
+      "thumbnailUrl": "/seedance/prompts/champagne-diver.webp",
+      "duration": 4.042,
+      "resolution": "720p",
+      "aspectRatio": "16:9",
+      "nativeAudio": false,
+      "promptBreakdown": {
+        "subject": "A tiny brass deep-sea diver in a champagne flute.",
+        "action": "The diver glides down as bubbles rise around them.",
+        "environment": "Golden champagne against a dark velvet studio.",
+        "cameraMovement": "A smooth vertical track following the diver.",
+        "lighting": "Golden backlight reveals bubbles and glass refraction.",
+        "audio": "Requested effervescence and muffled bubbles.",
+        "constraints": "Realistic refraction and liquid; no text or logos."
+      },
+      "promptVariations": [
+        "Track the diver from above as a narrow column of bubbles rises past the suit.",
+        "Use a still macro frame and let the diver descend slowly through bright golden bubbles."
+      ],
+      "recommendedSettings": {
+        "model": "Seedance 2.6 Flash",
+        "generationMode": "text",
+        "duration": "4s",
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "nativeAudio": false,
+        "notes": "Sample rendered silent (Audio off); toggle Native Audio on to include the Audio cues."
+      },
+      "referenceRequired": false,
+      "referenceNotes": "No reference upload required.",
+      "testResult": {
+        "summary": "AVFoundation measured 1280 × 720, 4.042 seconds, with zero audio tracks; the sample rendered silent.",
+        "testedAt": "2026-12-22",
+        "outputUrl": "https://media.seedance3.cc/7.mp4"
+      },
+      "createdAt": "2026-12-22",
+      "updatedAt": "2026-12-22"
+    },
+    {
+      "id": "s26-cyber-ramen-robot",
+      "slug": "cyberpunk-night-market-ramen-robot",
+      "title": "Cyberpunk Night Market Ramen Robot",
+      "description": "A service robot slides over a steaming ramen bowl and delivers a playful English line in neon rain.",
+      "category": "Dialogue & Lip Sync",
+      "tags": [
+        "robot",
+        "ramen",
+        "dialogue",
+        "silent sample"
+      ],
+      "model": "Seedance 2.6 Flash",
+      "generationMode": "text",
+      "prompt": "Cinematic medium close-up at a steamy neon-lit cyberpunk night market stall in light rain: a charismatic humanoid service robot with sleek brushed-titanium plating and expressive glowing cyan optic eyes slides a steaming bowl of glowing golden ramen forward, leans slightly toward the camera, and says clearly in a playful natural English voice, \"Extra chili, human?\" Vibrant magenta and amber neon bokeh shimmers on wet rain streaks behind the counter. Gentle handheld push-in camera. Audio: clear natural slightly metallic voice with accurate mouth movement, sizzling broth, soft street rain; no music. Photorealistic metal reflections and steam, no text or logos.",
+      "videoUrl": "https://media.seedance3.cc/8.mp4",
+      "thumbnailUrl": "/seedance/prompts/cyber-ramen-robot.webp",
+      "duration": 4.042,
+      "resolution": "720p",
+      "aspectRatio": "16:9",
+      "nativeAudio": false,
+      "promptBreakdown": {
+        "subject": "A titanium service robot with cyan optic eyes.",
+        "action": "It slides a ramen bowl forward and says one short line.",
+        "environment": "A neon night-market stall in light rain.",
+        "cameraMovement": "A gentle handheld push-in.",
+        "lighting": "Magenta and amber neon reflect on wet surfaces.",
+        "audio": "Requested English dialogue, sizzling broth and street rain.",
+        "constraints": "Natural mouth movement; no music, text or logos."
+      },
+      "promptVariations": [
+        "Change the line to \"Mild today, human?\" and keep the same single speaker and quiet street bed.",
+        "Use a locked medium close-up and let the robot finish the sentence before the bowl reaches frame center."
+      ],
+      "recommendedSettings": {
+        "model": "Seedance 2.6 Flash",
+        "generationMode": "text",
+        "duration": "4s",
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "nativeAudio": false,
+        "notes": "Sample rendered silent (Audio off); toggle Native Audio on to include the Audio cues."
+      },
+      "referenceRequired": false,
+      "referenceNotes": "No reference upload required.",
+      "testResult": {
+        "summary": "AVFoundation measured 1280 × 720, 4.042 seconds, with zero audio tracks; the sample rendered silent.",
+        "testedAt": "2026-12-22",
+        "outputUrl": "https://media.seedance3.cc/8.mp4"
+      },
+      "createdAt": "2026-12-22",
+      "updatedAt": "2026-12-22"
+    }
+  ]
+}

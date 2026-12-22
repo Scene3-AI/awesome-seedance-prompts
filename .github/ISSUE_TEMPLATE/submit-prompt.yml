@@ -1,0 +1,43 @@
+name: Submit a prompt
+description: Propose an original Seedance prompt or tested example
+title: '[Prompt] '
+labels: ['prompt submission']
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Prompt title
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Full prompt
+      description: Include Subject, Action, Environment, Camera, Lighting, Audio, and Constraints.
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Exact model and settings
+      placeholder: Seedance 2.6 Flash · 4s · 720p · 16:9 · Audio off
+    validations:
+      required: true
+  - type: dropdown
+    id: test-status
+    attributes:
+      label: Test status
+      options:
+        - Untested
+        - Tested by me
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Rights and accuracy
+      options:
+        - label: This prompt is my original writing or I have permission to submit it.
+          required: true
+        - label: I have not mislabeled the model version or attributed third-party media to Scene3 AI.
+          required: true

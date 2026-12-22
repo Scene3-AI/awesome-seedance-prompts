@@ -1,0 +1,10 @@
+# Product & Commercials
+
+| Preview | Example | Settings | Studio |
+| --- | --- | --- | --- |
+| [![Flame-Seared Street Wok Commercial](../assets/examples/flame-seared-street-wok-commercial/preview.jpg)](../cases/flame-seared-street-wok-commercial/README.md) | [Flame-Seared Street Wok Commercial](../cases/flame-seared-street-wok-commercial/README.md) | TEXT · 4s · 720p · 16:9 · Seedance 2.6 Flash · Native Audio | [Try free](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_flame-seared-street-wok-commercial) |
+| [![Iced Espresso Macro Splash](../assets/examples/iced-espresso-macro-splash/preview.jpg)](../cases/iced-espresso-macro-splash/README.md) | [Iced Espresso Macro Splash](../cases/iced-espresso-macro-splash/README.md) | TEXT · 4s · 720p · 16:9 · Seedance 2.6 Flash · Silent | [Try free](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_iced-espresso-macro-splash) |
+| [![Obsidian Tourbillon Watch Macro](../assets/examples/obsidian-tourbillon-watch-macro/preview.jpg)](../cases/obsidian-tourbillon-watch-macro/README.md) | [Obsidian Tourbillon Watch Macro](../cases/obsidian-tourbillon-watch-macro/README.md) | TEXT · 4s · 720p · 16:9 · Seedance 2.6 Flash · Silent | [Try free](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_obsidian-tourbillon-watch-macro) |
+| [![Miniature Diver in Champagne Flute](../assets/examples/miniature-diver-champagne-flute/preview.jpg)](../cases/miniature-diver-champagne-flute/README.md) | [Miniature Diver in Champagne Flute](../cases/miniature-diver-champagne-flute/README.md) | TEXT · 4s · 720p · 16:9 · Seedance 2.6 Flash · Silent | [Try free](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_miniature-diver-champagne-flute) |
+
+[Browse all Seedance prompts](../README.md)
