@@ -10,7 +10,7 @@ A practical, machine-readable collection of original Seedance prompts paired wit
 
 ## Media & Copyright Notice
 
-All 12 prompts and the corresponding test renders were created and tested by Scene3 AI. The MP4 files are hosted at [media.seedance3.cc](https://media.seedance3.cc); preview images in this repository are optimized still frames from those renders. Please open an [issue](https://github.com/Scene3-AI/awesome-seedance-prompts/issues) if you spot an attribution, playback, or data problem. Do not re-upload these videos or claim them as your own.
+All 12 prompts and the corresponding test renders were created and tested by Scene3 AI. The MP4 files are hosted on Scene3 AI's media CDN; preview images in this repository are optimized still frames from those renders. Please open an [issue](https://github.com/Scene3-AI/awesome-seedance-prompts/issues) if you spot an attribution, playback, or data problem. Do not re-upload these videos or claim them as your own.
 
 ## Online Studio vs. This Repository
 

@@ -10,7 +10,7 @@
 
 ## 媒体与版权声明
 
-这 12 条提示词及其对应测试片段由 Scene3 AI 创作并实测。MP4 视频托管于 [media.seedance3.cc](https://media.seedance3.cc)，仓库预览图为实测视频优化后的静帧。如发现署名、播放或数据问题，请提交 [Issue](https://github.com/Scene3-AI/awesome-seedance-prompts/issues)。请勿重新上传这些视频或声称为本人作品。
+这 12 条提示词及其对应测试片段由 Scene3 AI 创作并实测。MP4 视频托管于 Scene3 AI 媒体 CDN，仓库预览图为实测视频优化后的静帧。如发现署名、播放或数据问题，请提交 [Issue](https://github.com/Scene3-AI/awesome-seedance-prompts/issues)。请勿重新上传这些视频或声称为本人作品。
 
 ## 在线工作台与 GitHub 仓库
 
