@@ -1,16 +1,16 @@
 # Awesome Seedance Prompts
 
-[![Scene3 AI — Seedance Prompts](https://github.com/Scene3-AI/awesome-seedance-prompts/raw/main/assets/header.jpg)](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=hero)
+[![Seedance3.cc — Seedance Prompts](https://github.com/Scene3-AI/awesome-seedance-prompts/raw/main/assets/header.jpg)](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=hero)
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/Scene3-AI/awesome-seedance-prompts?style=social)](https://github.com/Scene3-AI/awesome-seedance-prompts/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Validation CI](https://github.com/Scene3-AI/awesome-seedance-prompts/actions/workflows/validate.yml/badge.svg)](https://github.com/Scene3-AI/awesome-seedance-prompts/actions/workflows/validate.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 🌐 **English** | [简体中文](README.zh-CN.md)
 
-A practical, machine-readable collection of original Seedance prompts paired with real Scene3 AI test renders.
+A practical, machine-readable collection of original Seedance prompts paired with real Seedance3.cc test renders.
 
 ## Media & Copyright Notice
 
-All 12 prompts and the corresponding test renders were created and tested by Scene3 AI. The MP4 files are hosted on Scene3 AI's media CDN; preview images in this repository are optimized still frames from those renders. Please open an [issue](https://github.com/Scene3-AI/awesome-seedance-prompts/issues) if you spot an attribution, playback, or data problem. Do not re-upload these videos or claim them as your own.
+All 12 prompts and the corresponding test renders were created and tested by Seedance3.cc. The MP4 files are hosted on Seedance3.cc's media CDN; preview images in this repository are optimized still frames from those renders. Please open an [issue](https://github.com/Scene3-AI/awesome-seedance-prompts/issues) if you spot an attribution, playback, or data problem. Do not re-upload these videos or claim them as your own.
 
 ## Online Studio vs. This Repository
 
