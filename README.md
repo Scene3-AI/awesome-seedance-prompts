@@ -2,7 +2,7 @@
 
 [![Seedance3.cc — Seedance Prompts](https://github.com/Seedance3-cc/awesome-seedance-prompts/raw/main/assets/header.jpg)](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=hero)
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/Seedance3-cc/awesome-seedance-prompts?style=social)](https://github.com/Seedance3-cc/awesome-seedance-prompts/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Validation CI](https://github.com/Seedance3-cc/awesome-seedance-prompts/actions/workflows/validate.yml/badge.svg)](https://github.com/Seedance3-cc/awesome-seedance-prompts/actions/workflows/validate.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/Seedance3-cc/awesome-seedance-prompts?style=social)](https://github.com/Seedance3-cc/awesome-seedance-prompts) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Validation CI](https://github.com/Seedance3-cc/awesome-seedance-prompts/actions/workflows/validate.yml/badge.svg)](https://github.com/Seedance3-cc/awesome-seedance-prompts/actions/workflows/validate.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 🌐 **English** | [简体中文](README.zh-CN.md)
 
