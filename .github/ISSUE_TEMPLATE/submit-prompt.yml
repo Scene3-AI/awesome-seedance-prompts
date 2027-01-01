@@ -39,5 +39,5 @@ body:
       options:
         - label: This prompt is my original writing or I have permission to submit it.
           required: true
-        - label: I have not mislabeled the model version or attributed third-party media to Scene3 AI.
+        - label: I have not mislabeled the model version or attributed third-party media to Seedance3.cc.
           required: true

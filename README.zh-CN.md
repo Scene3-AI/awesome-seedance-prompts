@@ -1,16 +1,16 @@
 # Awesome Seedance Prompts（Seedance 2.6 / 3.0 实测提示词库）
 
-[![Scene3 AI — Seedance Prompts](https://github.com/Scene3-AI/awesome-seedance-prompts/raw/main/assets/header.jpg)](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=hero)
+[![Seedance3.cc — Seedance Prompts](https://github.com/Seedance3-cc/awesome-seedance-prompts/raw/main/assets/header.jpg)](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=hero)
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/Scene3-AI/awesome-seedance-prompts?style=social)](https://github.com/Scene3-AI/awesome-seedance-prompts/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Validation CI](https://github.com/Scene3-AI/awesome-seedance-prompts/actions/workflows/validate.yml/badge.svg)](https://github.com/Scene3-AI/awesome-seedance-prompts/actions/workflows/validate.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/Seedance3-cc/awesome-seedance-prompts?style=social)](https://github.com/Seedance3-cc/awesome-seedance-prompts/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Validation CI](https://github.com/Seedance3-cc/awesome-seedance-prompts/actions/workflows/validate.yml/badge.svg)](https://github.com/Seedance3-cc/awesome-seedance-prompts/actions/workflows/validate.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 🌐 [English](README.md) | **简体中文**
 
-一组原创 Seedance 提示词与 Scene3 AI 实测视频配对整理而成，提供可复制文本、导演拆解、变体与预览封面。
+一组原创 Seedance 提示词与 Seedance3.cc 实测视频配对整理而成，提供可复制文本、导演拆解、变体与预览封面。
 
 ## 媒体与版权声明
 
-这 12 条提示词及其对应测试片段由 Scene3 AI 创作并实测。MP4 视频托管于 Scene3 AI 媒体 CDN，仓库预览图为实测视频优化后的静帧。如发现署名、播放或数据问题，请提交 [Issue](https://github.com/Scene3-AI/awesome-seedance-prompts/issues)。请勿重新上传这些视频或声称为本人作品。
+这 12 条提示词及其对应测试片段由 Seedance3.cc 创作并实测。MP4 视频托管于 Seedance3.cc 媒体 CDN，仓库预览图为实测视频优化后的静帧。如发现署名、播放或数据问题，请提交 [Issue](https://github.com/Seedance3-cc/awesome-seedance-prompts/issues)。请勿重新上传这些视频或声称为本人作品。
 
 ## 在线工作台与 GitHub 仓库
 
@@ -40,7 +40,7 @@
 | 音频 | 联合音画共生成，支持多语种语音 | 请以在线模型选择器显示为准 |
 | 参考输入 | 最多 50 个多模态文件：30 张图片、10 个视频、10 个音频 | 更快、成本更低；此处不推测参考数量上限 |
 
-以上为模型规格；Scene3 AI 网页工作台当前提供文生视频、单图参考和首尾帧控制（最多 2 张图）。具体可选参数以工作台实时模型选择器为准。
+以上为模型规格；Seedance3.cc 网页工作台当前提供文生视频、单图参考和首尾帧控制（最多 2 张图）。具体可选参数以工作台实时模型选择器为准。
 
 ## 七步 Seedance 导演级提示词公式
 
