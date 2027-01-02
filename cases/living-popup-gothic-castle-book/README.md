@@ -39,6 +39,6 @@ Magical photorealistic VFX macro shot on a warm candlelit wooden library table: 
 
 **Settings note:** Sample rendered silent (Audio off); toggle Native Audio on to include the Audio cues.
 
-[▶ Watch MP4](https://media.seedance3.cc/6.mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_living-popup-gothic-castle-book)
+[▶ Watch MP4](https://media.seedance3.cc/6.mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_living-popup-gothic-castle-book#living-popup-gothic-castle-book)
 
 [Back to all examples](../../README.md)

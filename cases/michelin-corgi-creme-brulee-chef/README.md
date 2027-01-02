@@ -39,6 +39,6 @@ Cinematic medium close-up in a moody Michelin open kitchen: an adorable fluffy W
 
 **Settings note:** Sample rendered silent (Audio off); toggle Native Audio on to include the Audio cues.
 
-[▶ Watch MP4](https://media.seedance3.cc/4.mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_michelin-corgi-creme-brulee-chef)
+[▶ Watch MP4](https://media.seedance3.cc/4.mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_michelin-corgi-creme-brulee-chef#michelin-corgi-creme-brulee-chef)
 
 [Back to all examples](../../README.md)

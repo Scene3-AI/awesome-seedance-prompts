@@ -10,7 +10,8 @@
     "descriptionZh": "潜入画中的海洋，再回到摊开的书页。",
     "seconds": 30,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/59.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/59.webp",
+    "anchor": "into-the-whale-sketchbook"
   },
   {
     "category": "Cinematic",
@@ -23,7 +24,8 @@
     "descriptionZh": "用屋瓦和白衣人衬托巨龙的体量。",
     "seconds": 10,
     "ratio": null,
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/0.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/0.webp",
+    "anchor": "white-dragon-on-the-rooftops"
   },
   {
     "category": "Product",
@@ -36,7 +38,8 @@
     "descriptionZh": "一道光沿瓶身滑过金色字样。",
     "seconds": 8,
     "ratio": "9:16",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/27.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/27.webp",
+    "anchor": "black-and-gold-perfume"
   },
   {
     "category": "UGC & Social",
@@ -49,7 +52,8 @@
     "descriptionZh": "用日常片段串起一篇私人旅行日记。",
     "seconds": 30,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/53.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/53.webp",
+    "anchor": "one-day-in-rome"
   },
   {
     "category": "Animation",
@@ -62,7 +66,8 @@
     "descriptionZh": "一抹红衣引导视线穿过层层象牙白纸景。",
     "seconds": 12,
     "ratio": null,
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/1.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/1.webp",
+    "anchor": "paper-crane-over-jiangnan"
   },
   {
     "category": "Action",
@@ -75,7 +80,8 @@
     "descriptionZh": "镜头追随两名斗士穿过雨中的石庭。",
     "seconds": 45,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/39.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/39.webp",
+    "anchor": "fire-vs-lightning"
   },
   {
     "category": "Dialogue",
@@ -88,7 +94,8 @@
     "descriptionZh": "让两个纸偶各有自己的声音和表情。",
     "seconds": 12,
     "ratio": "9:16",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/44.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/44.webp",
+    "anchor": "the-badger-and-the-critic"
   },
   {
     "category": "Cinematic",
@@ -101,7 +108,8 @@
     "descriptionZh": "跟随女孩走入树林，点点微光牵引着她的目光。",
     "seconds": 23,
     "ratio": "9:16",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/29.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/29.webp",
+    "anchor": "a-light-in-the-forest"
   },
   {
     "category": "Transitions",
@@ -114,7 +122,8 @@
     "descriptionZh": "未来战甲在战场上逐片包裹战士的身体。",
     "seconds": 15,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/56.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/56.webp",
+    "anchor": "golden-armor-reveal"
   },
   {
     "category": "UGC & Social",
@@ -127,7 +136,8 @@
     "descriptionZh": "清晨从家出发，搭上沿海列车。",
     "seconds": 31,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/50.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/50.webp",
+    "anchor": "seaside-school-diary"
   },
   {
     "category": "Animation",
@@ -140,7 +150,8 @@
     "descriptionZh": "画笔和纸张变成巨大的游乐场。",
     "seconds": 30,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/38.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/38.webp",
+    "anchor": "the-tiny-artist"
   },
   {
     "category": "Transitions",
@@ -153,7 +164,8 @@
     "descriptionZh": "水位渐涨，镜头从鱼缸转到雨中的屋顶。",
     "seconds": 12,
     "ratio": null,
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/2.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/2.webp",
+    "anchor": "from-goldfish-to-rainfall"
   },
   {
     "category": "Product",
@@ -166,7 +178,8 @@
     "descriptionZh": "飞溅的果汁衬出磨砂膏绵密的质地。",
     "seconds": 15,
     "ratio": "9:16",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/23.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/23.webp",
+    "anchor": "cherry-body-polish"
   },
   {
     "category": "Cinematic",
@@ -179,7 +192,8 @@
     "descriptionZh": "镜头在男孩的校园记忆与当下之间切换。",
     "seconds": 48,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/34.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/34.webp",
+    "anchor": "echoes-in-the-hallway"
   },
   {
     "category": "Transitions",
@@ -192,7 +206,8 @@
     "descriptionZh": "镜前的日常化妆变成金属质感的人像。",
     "seconds": 19,
     "ratio": "9:16",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/57.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/57.webp",
+    "anchor": "mascara-to-liquid-silver"
   },
   {
     "category": "Action",
@@ -205,7 +220,8 @@
     "descriptionZh": "红手套映入眼帘，雪橇沿缆车和山村一路滑下。",
     "seconds": 25,
     "ratio": null,
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/3.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/3.webp",
+    "anchor": "alpine-sled-pov"
   },
   {
     "category": "UGC & Social",
@@ -218,7 +234,8 @@
     "descriptionZh": "用第一视角把组装过程拍成短评。",
     "seconds": 15,
     "ratio": "9:16",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/51.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/51.webp",
+    "anchor": "standing-desk-unboxing"
   },
   {
     "category": "Animation",
@@ -231,7 +248,8 @@
     "descriptionZh": "毛茸茸的主角为冷色雪景添上暖意。",
     "seconds": 45,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/35.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/35.webp",
+    "anchor": "snowbound-village"
   },
   {
     "category": "Cinematic",
@@ -244,7 +262,8 @@
     "descriptionZh": "固定城市天际线，记录倒数和烟花绽放。",
     "seconds": 38,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/28.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/28.webp",
+    "anchor": "midnight-on-the-river"
   },
   {
     "category": "Animation",
@@ -257,7 +276,8 @@
     "descriptionZh": "水彩在纸面晕开，狐狸随色彩的流动穿过画面。",
     "seconds": 30,
     "ratio": null,
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/4.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/4.webp",
+    "anchor": "a-fox-in-watercolor"
   },
   {
     "category": "Dialogue",
@@ -270,7 +290,8 @@
     "descriptionZh": "旋翼飞转，两人在门口展开对话。",
     "seconds": 30,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/45.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/45.webp",
+    "anchor": "helicopter-pizza-delivery"
   },
   {
     "category": "Product",
@@ -283,7 +304,8 @@
     "descriptionZh": "从柔光下的产品切到佩戴特写。",
     "seconds": 15,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/22.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/22.webp",
+    "anchor": "wireless-earbuds-in-white"
   },
   {
     "category": "Action",
@@ -296,7 +318,8 @@
     "descriptionZh": "猩红披风让孤身迎战的战士从机械大军中脱颖而出。",
     "seconds": 30,
     "ratio": null,
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/5.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/5.webp",
+    "anchor": "last-stand-in-the-rain"
   },
   {
     "category": "Transitions",
@@ -309,7 +332,8 @@
     "descriptionZh": "用无缝转场让同一位食客穿梭于各座城市。",
     "seconds": 25,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/58.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/58.webp",
+    "anchor": "a-table-in-every-city"
   },
   {
     "category": "Action",
@@ -322,7 +346,8 @@
     "descriptionZh": "镜头跟随骑手高速起跳，飞向飞机。",
     "seconds": 30,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/40.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/40.webp",
+    "anchor": "motorcycle-to-midair"
   },
   {
     "category": "UGC & Social",
@@ -335,7 +360,8 @@
     "descriptionZh": "在窗边用手持镜头安静地展示产品。",
     "seconds": 30,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/52.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/52.webp",
+    "anchor": "window-light-skincare"
   },
   {
     "category": "Animation",
@@ -348,7 +374,8 @@
     "descriptionZh": "一根黄色毛线从温暖的小屋延伸到雪地。",
     "seconds": 12,
     "ratio": null,
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/6.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/6.webp",
+    "anchor": "a-knitted-winter-gift"
   },
   {
     "category": "Cinematic",
@@ -361,7 +388,8 @@
     "descriptionZh": "深色剪影与白雪覆盖的岸线形成对比。",
     "seconds": 31,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/31.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/31.webp",
+    "anchor": "winter-shore-portrait"
   },
   {
     "category": "Product",
@@ -374,7 +402,8 @@
     "descriptionZh": "旋转的几何图案中，每块饼干都配上对应的水果。",
     "seconds": 18,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/24.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/24.webp",
+    "anchor": "fruit-cookie-carousel"
   },
   {
     "category": "Dialogue",
@@ -387,7 +416,8 @@
     "descriptionZh": "睡意朦胧的告白刚结束，镜头便切到床另一侧的反应。",
     "seconds": 22,
     "ratio": "9:16",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/46.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/46.webp",
+    "anchor": "breakfast-in-a-dream"
   },
   {
     "category": "Animation",
@@ -400,7 +430,8 @@
     "descriptionZh": "用竖屏动画记录一家人的冬日出游。",
     "seconds": 29,
     "ratio": "9:16",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/37.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/37.webp",
+    "anchor": "a-family-snow-day"
   },
   {
     "category": "UGC & Social",
@@ -413,7 +444,8 @@
     "descriptionZh": "跟随旅人穿梭于咖啡馆和甜点店。",
     "seconds": 30,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/54.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/54.webp",
+    "anchor": "summer-in-seoul"
   },
   {
     "category": "Cinematic",
@@ -426,7 +458,8 @@
     "descriptionZh": "透过理发店的镜子捕捉顾客看到新发型的反应。",
     "seconds": 30,
     "ratio": null,
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/7.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/7.webp",
+    "anchor": "first-haircut-on-minidv"
   },
   {
     "category": "Action",
@@ -439,7 +472,8 @@
     "descriptionZh": "以发光的剑刃为中心编排奇幻对决。",
     "seconds": 30,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/41.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/41.webp",
+    "anchor": "the-golden-dragon-sword"
   },
   {
     "category": "Product",
@@ -452,7 +486,8 @@
     "descriptionZh": "一抹鲜红从新鲜番茄延续到披萨切片。",
     "seconds": 19,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/26.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/26.webp",
+    "anchor": "tomato-to-table"
   },
   {
     "category": "Cinematic",
@@ -465,7 +500,8 @@
     "descriptionZh": "用熟悉的街景衬托猫咪的巨大身形。",
     "seconds": 30,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/30.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/30.webp",
+    "anchor": "giant-cat-on-the-school-run"
   },
   {
     "category": "Dialogue",
@@ -478,7 +514,8 @@
     "descriptionZh": "一个反打镜头揭示局势逆转。",
     "seconds": 28,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/47.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/47.webp",
+    "anchor": "the-garage-standoff"
   },
   {
     "category": "Animation",
@@ -491,7 +528,8 @@
     "descriptionZh": "紧张的奶锅等厨师一转身就扑了锅。",
     "seconds": 14,
     "ratio": null,
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/8.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/8.webp",
+    "anchor": "the-mischievous-milk-pot"
   },
   {
     "category": "UGC & Social",
@@ -504,7 +542,8 @@
     "descriptionZh": "交替展示面霜罐特写和自然涂抹的动作。",
     "seconds": 25,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/55.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/55.webp",
+    "anchor": "morning-moisturizer-routine"
   },
   {
     "category": "Action",
@@ -517,7 +556,8 @@
     "descriptionZh": "每次冰封攻击都伴随熔岩迸发。",
     "seconds": 15,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/42.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/42.webp",
+    "anchor": "ice-against-lava"
   },
   {
     "category": "Cinematic",
@@ -530,7 +570,8 @@
     "descriptionZh": "放映机的光束照出观众席中潜伏的身影。",
     "seconds": 30,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/33.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/33.webp",
+    "anchor": "horror-at-the-movies"
   },
   {
     "category": "Animation",
@@ -543,7 +584,8 @@
     "descriptionZh": "天台晚餐中，两人在烛光下分享甜点。",
     "seconds": 28,
     "ratio": "9:16",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/36.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/36.webp",
+    "anchor": "strawberry-cake-at-dusk"
   },
   {
     "category": "Dialogue",
@@ -556,7 +598,8 @@
     "descriptionZh": "西部片对白响起前，留一段紧张的沉默。",
     "seconds": 30,
     "ratio": "1:1",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/48.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/48.webp",
+    "anchor": "last-warning-at-the-saloon"
   },
   {
     "category": "Transitions",
@@ -569,7 +612,8 @@
     "descriptionZh": "画中的水豚踏上桌面，逐渐有了重量和真实的质感。",
     "seconds": 30,
     "ratio": null,
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/9.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/9.webp",
+    "anchor": "a-capybara-steps-off-the-page"
   },
   {
     "category": "Product",
@@ -582,7 +626,8 @@
     "descriptionZh": "微缩造型团队为花园里的客人调整高跟鞋。",
     "seconds": 13,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/25.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/25.webp",
+    "anchor": "tiny-stylists-at-work"
   },
   {
     "category": "Action",
@@ -595,7 +640,8 @@
     "descriptionZh": "从缆车出发，在白雪覆盖的山间度假村疾驰。",
     "seconds": 25,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/43.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/43.webp",
+    "anchor": "ski-resort-chase"
   },
   {
     "category": "Cinematic",
@@ -608,7 +654,8 @@
     "descriptionZh": "让熟悉的死神走进厨房，忙着做意面。",
     "seconds": 45,
     "ratio": "9:16",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/32.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/32.webp",
+    "anchor": "the-reaper-makes-pasta"
   },
   {
     "category": "Dialogue",
@@ -621,6 +668,7 @@
     "descriptionZh": "以城市灯火为背景，在两位说话者之间切换镜头。",
     "seconds": 30,
     "ratio": "16:9",
-    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/49.webp"
+    "preview": "https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/49.webp",
+    "anchor": "rooftop-date-night"
   }
 ]

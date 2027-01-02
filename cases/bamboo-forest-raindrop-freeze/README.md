@@ -39,6 +39,6 @@ Epic wuxia high-speed cinematic shot in a misty dark-green bamboo forest during 
 
 **Settings note:** Sample rendered silent (Audio off); toggle Native Audio on to include the Audio cues.
 
-[▶ Watch MP4](https://media.seedance3.cc/5.mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_bamboo-forest-raindrop-freeze)
+[▶ Watch MP4](https://media.seedance3.cc/5.mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_bamboo-forest-raindrop-freeze#bamboo-forest-raindrop-freeze)
 
 [Back to all examples](../../README.md)

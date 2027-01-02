@@ -39,6 +39,6 @@ Cinematic night action shot during heavy rain on a neon-lit futuristic urban ave
 
 **Settings note:** User-reported generation request. Output metadata is separately measured.
 
-[▶ Watch MP4](https://media.seedance3.cc/che.mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_neon-rainy-cyber-avenue-chase)
+[▶ Watch MP4](https://media.seedance3.cc/che.mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_neon-rainy-cyber-avenue-chase#neon-rainy-cyber-avenue-chase)
 
 [Back to all examples](../../README.md)

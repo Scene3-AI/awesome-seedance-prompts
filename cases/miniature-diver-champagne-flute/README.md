@@ -39,6 +39,6 @@ Surreal luxury commercial macro shot inside a glowing crystal champagne flute fi
 
 **Settings note:** Sample rendered silent (Audio off); toggle Native Audio on to include the Audio cues.
 
-[▶ Watch MP4](https://media.seedance3.cc/7.mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_miniature-diver-champagne-flute)
+[▶ Watch MP4](https://media.seedance3.cc/7.mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_miniature-diver-champagne-flute#miniature-diver-champagne-flute)
 
 [Back to all examples](../../README.md)

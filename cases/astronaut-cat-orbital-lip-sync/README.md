@@ -39,6 +39,6 @@ Ultra-realistic cinematic close-up inside an orbital space station: an adorable 
 
 **Settings note:** Seedance 2.6 · 4s · 720p · 16:9 · native audio on. Review the spoken line and lip sync after generation.
 
-[▶ Watch MP4](https://media.seedance3.cc/mao.mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_astronaut-cat-orbital-lip-sync)
+[▶ Watch MP4](https://media.seedance3.cc/mao.mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_astronaut-cat-orbital-lip-sync#astronaut-cat-orbital-lip-sync)
 
 [Back to all examples](../../README.md)

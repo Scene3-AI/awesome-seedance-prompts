@@ -39,6 +39,6 @@ Ultra high-speed macro commercial shot in a pitch-black studio: rich dark espres
 
 **Settings note:** Sample rendered silent (Audio off); toggle Native Audio on to include the Audio cues.
 
-[▶ Watch MP4](https://media.seedance3.cc/1.mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_iced-espresso-macro-splash)
+[▶ Watch MP4](https://media.seedance3.cc/1.mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_iced-espresso-macro-splash#iced-espresso-macro-splash)
 
 [Back to all examples](../../README.md)

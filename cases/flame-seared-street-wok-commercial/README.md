@@ -39,6 +39,6 @@ Dramatic high-speed commercial shot in a dark, moody open kitchen: a seasoned ch
 
 **Settings note:** User-reported generation request. Output metadata is separately measured.
 
-[▶ Watch MP4](https://media.seedance3.cc/video%20(1).mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_flame-seared-street-wok-commercial)
+[▶ Watch MP4](https://media.seedance3.cc/video%20(1).mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_flame-seared-street-wok-commercial#flame-seared-street-wok-commercial)
 
 [Back to all examples](../../README.md)

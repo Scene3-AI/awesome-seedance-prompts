@@ -39,6 +39,6 @@ Exhilarating first-person FPV drone shot diving rapidly down a lush emerald cany
 
 **Settings note:** Sample rendered silent (Audio off); toggle Native Audio on to include the Audio cues.
 
-[▶ Watch MP4](https://media.seedance3.cc/3.mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_fpv-waterfall-canyon-dive)
+[▶ Watch MP4](https://media.seedance3.cc/3.mp4) · [Try This Prompt Free on Seedance3.cc →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_fpv-waterfall-canyon-dive#fpv-waterfall-canyon-dive)
 
 [Back to all examples](../../README.md)
