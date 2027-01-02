@@ -6,11 +6,11 @@
 
 🌐 **English** | [简体中文](README.zh-CN.md)
 
-A practical, machine-readable collection of original Seedance prompts paired with real Seedance3.cc test renders.
+Explore **60 Seedance video examples**. Start with [12 original prompts and test renders](#featured-real-video-examples) for settings and variations, or browse [48 community videos by category](COMMUNITY.md) with creator credits.
 
 ## Media & Copyright Notice
 
-All 12 prompts and the corresponding test renders were created and tested by Seedance3.cc. The MP4 files are hosted on Seedance3.cc's media CDN; preview images in this repository are optimized still frames from those renders. Please open an [issue](https://github.com/Seedance3-cc/awesome-seedance-prompts/issues) if you spot an attribution, playback, or data problem. Do not re-upload these videos or claim them as your own.
+The 12 prompts in [prompts.json](content/prompts.json) and their test renders were created and tested by Seedance3.cc. The MP4 files are hosted on Seedance3.cc's media CDN; preview images in this repository are optimized still frames from those renders. Please open an [issue](https://github.com/Seedance3-cc/awesome-seedance-prompts/issues) if you spot an attribution, playback, or data problem. Do not re-upload these videos or claim them as your own.
 
 ## Online Studio vs. This Repository
 
@@ -198,4 +198,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Submit original prompts with clear model
 
 ## License
 
-Code, documentation, and prompt text are available under the [MIT License](LICENSE). Media rights and attribution are described above.
+Code, documentation, and prompt text are available under the [MIT License](LICENSE). Linked community prompts and videos are outside the scope of this license.
