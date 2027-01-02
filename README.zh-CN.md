@@ -6,7 +6,7 @@
 
 🌐 [English](README.md) | **简体中文**
 
-共 **60 条 Seedance 视频案例**。查看 [12 条原创提示词与实测参数](#12-条实测视频案例)，或按分类浏览 [48 条社区视频与作者署名](COMMUNITY.md)。
+共 **60 条 Seedance 视频案例**。查看 [12 条原创提示词与实测参数](#12-条实测视频案例)，或浏览 [48 条社区视频与作者署名](#社区视频案例)。也可[按分类查找](COMMUNITY.md)。
 
 ## 媒体与版权声明
 
@@ -173,6 +173,488 @@
 <a href="https://seedance3.cc/seedance-prompts#cyberpunk-night-market-ramen-robot"><img src="assets/examples/cyberpunk-night-market-ramen-robot/preview.jpg" width="520" alt="赛博夜市拉面机器人 预览封面"></a>
 
 [▶ 观看 MP4](https://media.seedance3.cc/8.mp4) · [查看完整英文提示词与拆解](cases/cyberpunk-night-market-ramen-robot/README.md) · [去 Seedance3.cc 免费一键试跑 →](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts&utm_content=case_cyberpunk-night-market-ramen-robot&utm_term=zh-CN)
+
+## 社区视频案例
+
+### 鲸鱼画册奇旅 · Into the Whale Sketchbook
+
+**转场 · 30s · 16:9 · Seedance** · 作者`@AIwithWania`
+
+潜入画中的海洋，再回到摊开的书页。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/59.webp" width="520" alt="鲸鱼画册奇旅 · Into the Whale Sketchbook 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full59.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 屋顶上的白龙 · White Dragon on the Rooftops
+
+**电影感 · 10s · Seedance 2.5** · 作者`@RayZhuAIGC`
+
+用屋瓦和白衣人衬托巨龙的体量。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/0.webp" width="520" alt="屋顶上的白龙 · White Dragon on the Rooftops 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full0.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 黑金香水 · Black and Gold Perfume
+
+**产品广告 · 8s · 9:16 · Seedance 2.0** · 作者`@AIwithRubii`
+
+一道光沿瓶身滑过金色字样。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/27.webp" width="520" alt="黑金香水 · Black and Gold Perfume 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full27.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 罗马一日 · One Day in Rome
+
+**社交短片 · 30s · 16:9 · Seedance 2.5** · 作者`@codewithhajra`
+
+用日常片段串起一篇私人旅行日记。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/53.webp" width="520" alt="罗马一日 · One Day in Rome 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full53.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 纸鹤飞越江南 · Paper Crane Over Jiangnan
+
+**动画 · 12s · Seedance 2.5 Flash** · 作者`@Andy4aicreate`
+
+一抹红衣引导视线穿过层层象牙白纸景。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/1.webp" width="520" alt="纸鹤飞越江南 · Paper Crane Over Jiangnan 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full1.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 烈火与闪电 · Fire vs. Lightning
+
+**动作 · 45s · 16:9 · Seedance 2.5** · 作者`@AyeshaEvie`
+
+镜头追随两名斗士穿过雨中的石庭。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/39.webp" width="520" alt="烈火与闪电 · Fire vs. Lightning 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full39.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 獾与评论家 · The Badger and the Critic
+
+**对白 · 12s · 9:16 · Seedance 2.5 Flash** · 作者`@Alyssa4aicreate`
+
+让两个纸偶各有自己的声音和表情。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/44.webp" width="520" alt="獾与评论家 · The Badger and the Critic 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full44.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 林间微光 · A Light in the Forest
+
+**电影感 · 23s · 9:16 · Seedance 2.6** · 作者`@JackAI62`
+
+跟随女孩走入树林，点点微光牵引着她的目光。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/29.webp" width="520" alt="林间微光 · A Light in the Forest 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full29.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 金甲现身 · Golden Armor Reveal
+
+**转场 · 15s · 16:9 · Seedance 2.0** · 作者`@draavenai`
+
+未来战甲在战场上逐片包裹战士的身体。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/56.webp" width="520" alt="金甲现身 · Golden Armor Reveal 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full56.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 海边上学日记 · Seaside School Diary
+
+**社交短片 · 31s · 16:9 · Seedance 2.5** · 作者`@ItsAnayaNoor`
+
+清晨从家出发，搭上沿海列车。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/50.webp" width="520" alt="海边上学日记 · Seaside School Diary 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full50.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 小小画家 · The Tiny Artist
+
+**动画 · 30s · 16:9 · Seedance 2.6** · 作者`@AIwithSynthia`
+
+画笔和纸张变成巨大的游乐场。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/38.webp" width="520" alt="小小画家 · The Tiny Artist 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full38.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 从金鱼到雨幕 · From Goldfish to Rainfall
+
+**转场 · 12s · Seedance 2.6** · 作者`@imMivra`
+
+水位渐涨，镜头从鱼缸转到雨中的屋顶。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/2.webp" width="520" alt="从金鱼到雨幕 · From Goldfish to Rainfall 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full2.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 樱桃身体磨砂膏 · Cherry Body Polish
+
+**产品广告 · 15s · 9:16 · Seedance 2.0** · 作者`@AIwithRubii`
+
+飞溅的果汁衬出磨砂膏绵密的质地。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/23.webp" width="520" alt="樱桃身体磨砂膏 · Cherry Body Polish 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full23.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 走廊回声 · Echoes in the Hallway
+
+**电影感 · 48s · 16:9 · Seedance 2.5** · 作者`@AiwithTabish`
+
+镜头在男孩的校园记忆与当下之间切换。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/34.webp" width="520" alt="走廊回声 · Echoes in the Hallway 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full34.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 从睫毛膏到液态银 · Mascara to Liquid Silver
+
+**转场 · 19s · 9:16 · Seedance 2.0** · 作者`@AiwithZelia`
+
+镜前的日常化妆变成金属质感的人像。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/57.webp" width="520" alt="从睫毛膏到液态银 · Mascara to Liquid Silver 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full57.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 雪橇第一视角 · Alpine Sled POV
+
+**动作 · 25s · Seedance 2.5** · 作者`@TheMidCrown`
+
+红手套映入眼帘，雪橇沿缆车和山村一路滑下。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/3.webp" width="520" alt="雪橇第一视角 · Alpine Sled POV 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full3.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 升降桌开箱 · Standing Desk Unboxing
+
+**社交短片 · 15s · 9:16 · Seedance 2.5** · 作者`@abs_crea8or`
+
+用第一视角把组装过程拍成短评。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/51.webp" width="520" alt="升降桌开箱 · Standing Desk Unboxing 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full51.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 雪封村庄 · Snowbound Village
+
+**动画 · 45s · 16:9 · Seedance 2.6** · 作者`@aiwithleo1`
+
+毛茸茸的主角为冷色雪景添上暖意。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/35.webp" width="520" alt="雪封村庄 · Snowbound Village 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full35.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 江上午夜 · Midnight on the River
+
+**电影感 · 38s · 16:9 · Seedance 2.5** · 作者`@ist_Elinaa`
+
+固定城市天际线，记录倒数和烟花绽放。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/28.webp" width="520" alt="江上午夜 · Midnight on the River 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full28.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 水彩狐狸 · A Fox in Watercolor
+
+**动画 · 30s · Seedance 2.5** · 作者`@MissDelulu9`
+
+水彩在纸面晕开，狐狸随色彩的流动穿过画面。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/4.webp" width="520" alt="水彩狐狸 · A Fox in Watercolor 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full4.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 直升机送披萨 · Helicopter Pizza Delivery
+
+**对白 · 30s · 16:9 · Seedance 2.6** · 作者`@ChillaiKalan__`
+
+旋翼飞转，两人在门口展开对话。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/45.webp" width="520" alt="直升机送披萨 · Helicopter Pizza Delivery 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full45.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 白色无线耳机 · Wireless Earbuds in White
+
+**产品广告 · 15s · 16:9 · Seedance 2.6** · 作者`@ZaraIrahh`
+
+从柔光下的产品切到佩戴特写。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/22.webp" width="520" alt="白色无线耳机 · Wireless Earbuds in White 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full22.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 雨中背水一战 · Last Stand in the Rain
+
+**动作 · 30s · Seedance 2.6** · 作者`@AiwithTabish`
+
+猩红披风让孤身迎战的战士从机械大军中脱颖而出。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/5.webp" width="520" alt="雨中背水一战 · Last Stand in the Rain 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full5.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 一城一桌 · A Table in Every City
+
+**转场 · 25s · 16:9 · Seedance 2.6** · 作者`@Goodmanprotocol`
+
+用无缝转场让同一位食客穿梭于各座城市。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/58.webp" width="520" alt="一城一桌 · A Table in Every City 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full58.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 摩托腾空 · Motorcycle to Midair
+
+**动作 · 30s · 16:9 · Seedance 2.6** · 作者`@AIwithkhan`
+
+镜头跟随骑手高速起跳，飞向飞机。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/40.webp" width="520" alt="摩托腾空 · Motorcycle to Midair 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full40.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 窗边护肤 · Window Light Skincare
+
+**社交短片 · 30s · 16:9 · Seedance 2.6** · 作者`@doctorwasif`
+
+在窗边用手持镜头安静地展示产品。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/52.webp" width="520" alt="窗边护肤 · Window Light Skincare 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full52.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 针织冬礼 · A Knitted Winter Gift
+
+**动画 · 12s · Seedance 2.5 Flash** · 作者`@Alyssa4aicreate`
+
+一根黄色毛线从温暖的小屋延伸到雪地。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/6.webp" width="520" alt="针织冬礼 · A Knitted Winter Gift 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full6.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 冬日岸边人像 · Winter Shore Portrait
+
+**电影感 · 31s · 16:9 · Seedance 2.5** · 作者`@ZyrenaNoor`
+
+深色剪影与白雪覆盖的岸线形成对比。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/31.webp" width="520" alt="冬日岸边人像 · Winter Shore Portrait 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full31.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 水果饼干转盘 · Fruit Cookie Carousel
+
+**产品广告 · 18s · 16:9 · Seedance 2.5** · 作者`@Goodmanprotocol`
+
+旋转的几何图案中，每块饼干都配上对应的水果。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/24.webp" width="520" alt="水果饼干转盘 · Fruit Cookie Carousel 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full24.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 梦中早餐 · Breakfast in a Dream
+
+**对白 · 22s · 9:16 · Seedance 2.5** · 作者`@Mavern_0x`
+
+睡意朦胧的告白刚结束，镜头便切到床另一侧的反应。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/46.webp" width="520" alt="梦中早餐 · Breakfast in a Dream 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full46.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 全家玩雪日 · A Family Snow Day
+
+**动画 · 29s · 9:16 · Seedance 2.5** · 作者`@Zarnab_with_Ai`
+
+用竖屏动画记录一家人的冬日出游。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/37.webp" width="520" alt="全家玩雪日 · A Family Snow Day 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full37.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 首尔之夏 · Summer in Seoul
+
+**社交短片 · 30s · 16:9 · Seedance 2.5** · 作者`@SimplyAnnisa`
+
+跟随旅人穿梭于咖啡馆和甜点店。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/54.webp" width="520" alt="首尔之夏 · Summer in Seoul 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full54.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### MiniDV 里的第一次理发 · First Haircut on MiniDV
+
+**电影感 · 30s · Seedance 2.5** · 作者`@doctorwasif`
+
+透过理发店的镜子捕捉顾客看到新发型的反应。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/7.webp" width="520" alt="MiniDV 里的第一次理发 · First Haircut on MiniDV 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full7.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 金龙剑 · The Golden Dragon Sword
+
+**动作 · 30s · 16:9 · Seedance 2.5** · 作者`@AetherAi12`
+
+以发光的剑刃为中心编排奇幻对决。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/41.webp" width="520" alt="金龙剑 · The Golden Dragon Sword 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full41.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 从番茄到餐桌 · Tomato to Table
+
+**产品广告 · 19s · 16:9 · Seedance 2.5** · 作者`@ItsEiraXa`
+
+一抹鲜红从新鲜番茄延续到披萨切片。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/26.webp" width="520" alt="从番茄到餐桌 · Tomato to Table 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full26.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 巨猫上学记 · Giant Cat on the School Run
+
+**电影感 · 30s · 16:9 · Seedance 2.5** · 作者`@draavenai`
+
+用熟悉的街景衬托猫咪的巨大身形。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/30.webp" width="520" alt="巨猫上学记 · Giant Cat on the School Run 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full30.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 车库对峙 · The Garage Standoff
+
+**对白 · 28s · 16:9 · Seedance 2.5** · 作者`@Ziha_ai`
+
+一个反打镜头揭示局势逆转。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/47.webp" width="520" alt="车库对峙 · The Garage Standoff 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full47.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 淘气的奶锅 · The Mischievous Milk Pot
+
+**动画 · 14s · Seedance 2.5** · 作者`@Zarnab_with_Ai`
+
+紧张的奶锅等厨师一转身就扑了锅。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/8.webp" width="520" alt="淘气的奶锅 · The Mischievous Milk Pot 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full8.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 晨间保湿 · Morning Moisturizer Routine
+
+**社交短片 · 25s · 16:9 · Seedance 2.6** · 作者`@Goodmanprotocol`
+
+交替展示面霜罐特写和自然涂抹的动作。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/55.webp" width="520" alt="晨间保湿 · Morning Moisturizer Routine 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full55.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 寒冰对熔岩 · Ice Against Lava
+
+**动作 · 15s · 16:9 · Seedance 2.5** · 作者`@itsSaira_1`
+
+每次冰封攻击都伴随熔岩迸发。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/42.webp" width="520" alt="寒冰对熔岩 · Ice Against Lava 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full42.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 影院惊魂 · Horror at the Movies
+
+**电影感 · 30s · 16:9 · Seedance 2.6** · 作者`@mehvishs25`
+
+放映机的光束照出观众席中潜伏的身影。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/33.webp" width="520" alt="影院惊魂 · Horror at the Movies 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full33.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 黄昏的草莓蛋糕 · Strawberry Cake at Dusk
+
+**动画 · 28s · 9:16 · Seedance 2.5** · 作者`@Zarnab_with_Ai`
+
+天台晚餐中，两人在烛光下分享甜点。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/36.webp" width="520" alt="黄昏的草莓蛋糕 · Strawberry Cake at Dusk 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full36.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 酒馆里的最后警告 · Last Warning at the Saloon
+
+**对白 · 30s · 1:1 · Seedance 2.5** · 作者`@Romi2656`
+
+西部片对白响起前，留一段紧张的沉默。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/48.webp" width="520" alt="酒馆里的最后警告 · Last Warning at the Saloon 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full48.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 水豚走出画纸 · A Capybara Steps Off the Page
+
+**转场 · 30s · Seedance 2.5** · 作者`@mehvishs25`
+
+画中的水豚踏上桌面，逐渐有了重量和真实的质感。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/9.webp" width="520" alt="水豚走出画纸 · A Capybara Steps Off the Page 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full9.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 迷你造型师 · Tiny Stylists at Work
+
+**产品广告 · 13s · 16:9 · Seedance 2.5** · 作者`@Just_sharon7`
+
+微缩造型团队为花园里的客人调整高跟鞋。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/25.webp" width="520" alt="迷你造型师 · Tiny Stylists at Work 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full25.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 滑雪场追逐 · Ski Resort Chase
+
+**动作 · 25s · 16:9 · Seedance 2.5** · 作者`@Hassanlaurent`
+
+从缆车出发，在白雪覆盖的山间度假村疾驰。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/43.webp" width="520" alt="滑雪场追逐 · Ski Resort Chase 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full43.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 死神做意面 · The Reaper Makes Pasta
+
+**电影感 · 45s · 9:16 · Seedance 2.5** · 作者`@MalikAi883`
+
+让熟悉的死神走进厨房，忙着做意面。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/32.webp" width="520" alt="死神做意面 · The Reaper Makes Pasta 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full32.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
+
+### 天台约会之夜 · Rooftop Date Night
+
+**对白 · 30s · 16:9 · Seedance 2.6** · 作者`@AIwithSynthia`
+
+以城市灯火为背景，在两位说话者之间切换镜头。
+
+<a href="https://seedance3.cc"><img src="https://media.seedance3.cc/prompts/v8-1e5ec56e/preview-hd/49.webp" width="520" alt="天台约会之夜 · Rooftop Date Night 预览封面"></a>
+
+[▶ 观看 MP4](https://media.seedance3.cc/prompts/v8-1e5ec56e/full49.mp4) · [浏览提示词库](https://seedance3.cc/seedance-prompts?utm_source=github&utm_medium=repo&utm_campaign=awesome_seedance_prompts) · [访问 Seedance3.cc →](https://seedance3.cc)
 
 ## 分类目录
 
